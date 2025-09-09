@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:project_1/StoryImage.dart';
 
 void main(){
   runApp(Facebook());
@@ -68,186 +69,220 @@ class Facebook extends StatelessWidget {
                   ),
 
                 ),
+               InkWell(
+                 
+                 onTap: (){
+                   Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/container.jpg',)));
+                 },
+                 child:  Container(
 
+                 height: 190,
+                 width: 100,
 
-                Container(
-                  height: 190,
-                  width: 100,
+                 decoration: BoxDecoration(
 
-                  decoration: BoxDecoration(
+                   color: Colors.blue,
+                   borderRadius: BorderRadius.circular(10),
+                   border: Border.all(color: Colors.black),
+                   image: DecorationImage(image: AssetImage('assets/container.jpg'),
+                     fit: BoxFit.cover,
 
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                    image: DecorationImage(image: AssetImage('assets/container.jpg'),
-                      fit: BoxFit.cover,
+                   ),
 
-                    ),
+                 ),
 
-                  ),
+                 child: Padding(padding: const EdgeInsets.all(8.0),
+                   child: Column(
+                     crossAxisAlignment: CrossAxisAlignment.start,
+                     children: [
+                       CircleAvatar(child: Text('Story 1', style: TextStyle(
+                           fontSize: 10, color: Colors.white),
 
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 1', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
+                       ),
 
-                        ),
+                         backgroundColor: Colors.black,
+                         backgroundImage: AssetImage('assets/usman.jpg'),
+                       ),
+                       Spacer(),
+                       Text("Usman"),
 
-                          backgroundColor: Colors.black,
-                          backgroundImage: AssetImage('assets/usman.jpg'),
-                        ),
-                        Spacer(),
-                        Text("Usman"),
+                     ],
 
-                      ],
+                   ),
 
-                    ),
+                 ),
 
-                  ),
+               ), ),
 
-                ),
+              
 
+              InkWell(
 
-                Container(
-                  height: 190,
-                  width: 100,
+                onTap: (){
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/img2.jpg',)));
+                },
+                child:    Container(
+                height: 190,
+                width: 100,
 
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                      image: DecorationImage(image: AssetImage('assets/img2.jpg'),
+                decoration: BoxDecoration(
+                  color: Colors.blue,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: Colors.black),
+                  image: DecorationImage(image: AssetImage('assets/img2.jpg'),
                       fit: BoxFit.cover),
-                  ),
-                  padding: const EdgeInsets.all(8.0),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      CircleAvatar(
-
-                        child: Text(
-                          "Story 2", style: TextStyle(fontSize: 10, color: Colors
-                            .white),),
-                        backgroundColor: Colors.black,
-                     backgroundImage: AssetImage('assets/Ali.jpg'),
-                      ),
-                      Spacer(),
-                      Text('Ali'),
-
-                    ],
-
-
-                  ),
                 ),
+                padding: const EdgeInsets.all(8.0),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    CircleAvatar(
 
-
-                Container(
-                  height: 190,
-                  width: 100,
-
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                    image: DecorationImage(image: AssetImage('assets/Sule.png'),
-                    fit: BoxFit.cover),
-                  ),
-
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 3', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
-                        ),
-                          backgroundColor: Colors.black,
-                       backgroundImage: AssetImage('assets/sule.jpg'),
-                        ),
-                        Spacer(),
-                        Text('Sule'),
-
-                      ],
-
+                      child: Text(
+                        "Story 2", style: TextStyle(fontSize: 10, color: Colors
+                          .white),),
+                      backgroundColor: Colors.black,
+                      backgroundImage: AssetImage('assets/Ali.jpg'),
                     ),
+                    Spacer(),
+                    Text('Ali'),
 
-                  ),
+                  ],
+
 
                 ),
+              ),),
+             
+
+                 InkWell(
+
+                   onTap: (){
+                     Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/Sule.png',)));
+                   },
+
+                   child:   Container(
+                   height: 190,
+                   width: 100,
+
+                   decoration: BoxDecoration(
+                     color: Colors.blue,
+                     borderRadius: BorderRadius.circular(10),
+                     border: Border.all(color: Colors.black),
+                     image: DecorationImage(image: AssetImage('assets/Sule.png'),
+                         fit: BoxFit.cover),
+                   ),
+
+                   child: Padding(padding: const EdgeInsets.all(8.0),
+                     child: Column(
+                       crossAxisAlignment: CrossAxisAlignment.start,
+                       children: [
+                         CircleAvatar(child: Text('Story 3', style: TextStyle(
+                             fontSize: 10, color: Colors.white),
+                         ),
+                           backgroundColor: Colors.black,
+                           backgroundImage: AssetImage('assets/sule.jpg'),
+                         ),
+                         Spacer(),
+                         Text('Sule'),
+
+                       ],
+
+                     ),
+
+                   ),
+
+                 ), ),
+             
+                  
+               InkWell(
+
+                 onTap: (){
+                   Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/waterFall.jpg',)));
+                 },
+                 child:   Container(
+                 height: 190,
+                 width: 100,
+
+                 decoration: BoxDecoration(
+                   color: Colors.blue,
+                   borderRadius: BorderRadius.circular(10),
+                   border: Border.all(color: Colors.black),
+                   image: DecorationImage(image: AssetImage('assets/waterFall.jpg'),
+                       fit: BoxFit.cover),
+                 ),
+
+                 child: Padding(padding: const EdgeInsets.all(8.0),
+                   child: Column(
+                     crossAxisAlignment: CrossAxisAlignment.start,
+                     children: [
+                       CircleAvatar(child: Text('Story 4', style: TextStyle(
+                           fontSize: 10, color: Colors.white),
+                       ),
+                         backgroundColor: Colors.black,
+                         backgroundImage: AssetImage('assets/Riaz.jpg'),
+                       ),
+                       Spacer(),
+                       Text('Riaz'),
+
+                     ],
+
+                   ),
+
+                 ),
+
+               ),),
+              
+
+                   InkWell(
+
+                     onTap: (){
+                       Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/Gun.jpg',)));
+                     },
+
+                     child:  Container(
+                     height: 190,
+                     width: 100,
+
+                     decoration: BoxDecoration(
+                       color: Colors.blue,
+                       borderRadius: BorderRadius.circular(10),
+                       border: Border.all(color: Colors.black),
+
+                       image: DecorationImage(image: AssetImage('assets/Gun.jpg'),
+                           fit: BoxFit.cover),
+                     ),
 
 
-                Container(
-                  height: 190,
-                  width: 100,
+                     child: Padding(padding: const EdgeInsets.all(8.0),
+                       child: Column(
+                         crossAxisAlignment: CrossAxisAlignment.start,
+                         children: [
+                           CircleAvatar(child: Text('Story 5', style: TextStyle(
+                               fontSize: 10, color: Colors.white),
+                           ),
+                             backgroundColor: Colors.black,
 
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                    image: DecorationImage(image: AssetImage('assets/waterFall.jpg'),
-                    fit: BoxFit.cover),
-                  ),
+                             backgroundImage: AssetImage('assets/Waqas.jpg'),   ),
 
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 4', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
-                        ),
-                          backgroundColor: Colors.black,
-                          backgroundImage: AssetImage('assets/Riaz.jpg'),
-                        ),
-                        Spacer(),
-                        Text('Riaz'),
+                           Spacer(),
+                           Text('Waseem'),
+                         ],
 
-                      ],
+                       ),
 
-                    ),
+                     ),
 
-                  ),
-
-                ),
+                   ),),
+               
 
 
-                Container(
-                  height: 190,
-                  width: 100,
+                InkWell(
 
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
+                  onTap: (){
+                    Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/sun.jpg',)));
+                  },
 
-                image: DecorationImage(image: AssetImage('assets/Gun.jpg'),
-                     fit: BoxFit.cover),
-                  ),
-
-
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 5', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
-                        ),
-                          backgroundColor: Colors.black,
-
-                     backgroundImage: AssetImage('assets/Waqas.jpg'),   ),
-
-                        Spacer(),
-                        Text('Waseem'),
-                      ],
-
-                    ),
-
-                  ),
-
-                ),
-
-
-                Container(
+                  child: Container(
                   height: 190,
                   width: 100,
 
@@ -267,7 +302,7 @@ class Facebook extends StatelessWidget {
                             fontSize: 10, color: Colors.white),
                         ),
                           backgroundColor: Colors.black,
-                     backgroundImage: AssetImage('assets/Ahm.jpg'),
+                          backgroundImage: AssetImage('assets/Ahm.jpg'),
                         ),
 
                         Spacer(),
@@ -277,44 +312,49 @@ class Facebook extends StatelessWidget {
                     ),
 
                   ),
+                ),),
+
+              InkWell(
+
+                onTap: (){
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=>StoryBack(storyimage: 'assets/wadi.jpg',)));
+                },
+                child: Container(
+                height: 190,
+                width: 100,
+
+                decoration: BoxDecoration(
+                  color: Colors.blue,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: Colors.black),
+                  image: DecorationImage(image: AssetImage('assets/wadi.jpg'),
+                      fit: BoxFit.cover),
                 ),
 
+                child: Padding(padding: const EdgeInsets.all(8.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      CircleAvatar(child: Text('Story 4', style: TextStyle(
+                          fontSize: 10, color: Colors.white),
+                      ),
+                        backgroundColor: Colors.black,
+                        backgroundImage: AssetImage('assets/Waseem.jpg'),
+                      ),
+                      Spacer(),
+                      Text("Waqas"),
 
-                Container(
-                  height: 190,
-                  width: 100,
-
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                    image: DecorationImage(image: AssetImage('assets/wadi.jpg'),
-                    fit: BoxFit.cover),
-                  ),
-
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 4', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
-                        ),
-                          backgroundColor: Colors.black,
-                          backgroundImage: AssetImage('assets/Waseem.jpg'),
-                        ),
-                        Spacer(),
-                        Text("Waqas"),
-
-                      ],
-
-                    ),
+                    ],
 
                   ),
 
                 ),
 
+              ),),
+                
 
-                Container(
+
+                InkWell(child: Container(
                   height: 190,
                   width: 100,
 
@@ -323,7 +363,7 @@ class Facebook extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                     border: Border.all(color: Colors.black),
                     image: DecorationImage(image: AssetImage('assets/bird.jpg'),
-                    fit: BoxFit.cover),
+                        fit: BoxFit.cover),
                   ),
 
                   child: Padding(padding: const EdgeInsets.all(8.0),
@@ -347,75 +387,36 @@ class Facebook extends StatelessWidget {
                   ),
 
 
-                ),
+                ),),
 
 
-                Container(
-                  height: 190,
-                  width: 100,
+               InkWell(child: Container(
+                 height: 190,
+                 width: 100,
 
-                  decoration: BoxDecoration(
-                    color: Colors.blue,
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.black),
-                    image: DecorationImage(image: AssetImage('assets/Rain.jpg'),
-                    fit: BoxFit.cover),
-                  ),
-
-                  child: Padding(padding: const EdgeInsets.all(8.0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        CircleAvatar(child: Text('Story 8', style: TextStyle(
-                            fontSize: 10, color: Colors.white),
-
-                        ),
-                          backgroundImage: AssetImage('assets/Zain.jpg'),
-                          backgroundColor: Colors.black,
-                        ),
-                        Text("Zain"),
+                 decoration: BoxDecoration(
+                   color: Colors.blue,
+                   borderRadius: BorderRadius.circular(10),
+                   border: Border.all(color: Colors.black),
+                   image: DecorationImage(image: AssetImage('assets/Vol.jpg'),
+                       fit: BoxFit.cover),
+                 ),
 
 
+                 child: Padding(padding: const EdgeInsets.all(8.0),
+                   child: Column(
+                     crossAxisAlignment: CrossAxisAlignment.start,
+                     children: [
+                       CircleAvatar(child: Text('Story 12', style: TextStyle(
+                           fontSize: 10, color: Colors.white),
+                       ),
+                         backgroundColor: Colors.black,
+                         backgroundImage: AssetImage('assets/Nom.jpg'),
+                       ),
 
+                       Spacer(),
 
-
-
-
-                      ],
-
-
-                    ),
-
-                  ),
-
-      ),
-             Container(
-               height: 190,
-               width: 100,
-
-               decoration: BoxDecoration(
-                 color: Colors.blue,
-                 borderRadius: BorderRadius.circular(10),
-                 border: Border.all(color: Colors.black),
-                 image: DecorationImage(image: AssetImage('assets/Vol.jpg'),
-                 fit: BoxFit.cover),
-               ),
-
-
-               child: Padding(padding: const EdgeInsets.all(8.0),
-                 child: Column(
-                   crossAxisAlignment: CrossAxisAlignment.start,
-                   children: [
-                     CircleAvatar(child: Text('Story 12', style: TextStyle(
-                         fontSize: 10, color: Colors.white),
-                     ),
-                       backgroundColor: Colors.black,
-                       backgroundImage: AssetImage('assets/Nom.jpg'),
-                     ),
-
-                     Spacer(),
-
-                     Text('Waseem'),
+                       Text('Waseem'),
 
 
 
@@ -438,14 +439,17 @@ class Facebook extends StatelessWidget {
 
 
 
-                   ],
+                     ],
+
+                   ),
 
                  ),
 
-               ),
-
-             ),
-             Container(
+               ) ,),
+             
+             
+             
+             InkWell(child: Container(
                height: 190,
                width: 100,
 
@@ -455,7 +459,7 @@ class Facebook extends StatelessWidget {
                  border: Border.all(color: Colors.black),
                  color: Colors.orangeAccent,
                  image: DecorationImage(image: AssetImage('assets/Sea.jpg'),
-                 fit: BoxFit.cover),
+                     fit: BoxFit.cover),
                ),
 
                child: Padding(
@@ -476,7 +480,10 @@ class Facebook extends StatelessWidget {
                    ],
                  ),
                ),
-             ),
+             ) ,)
+             
+             
+            
 
 
 
