@@ -2052,6 +2052,7 @@ import 'package:project_1/GoldApp.dart';
 import 'package:project_1/HomeWork.dart';
 import 'package:project_1/Lock.dart';
 import 'package:project_1/Wapda.dart';
+import 'package:project_1/drawer--.dart';
 void main(){
   runApp(MyApp());
 }
@@ -2074,7 +2075,7 @@ class MyApp extends StatelessWidget {
 
      // home: Lock(),
        // home: Login(),
-       home: Facebook(),
+       home: DrawerClass(),
     );
   }
 }
